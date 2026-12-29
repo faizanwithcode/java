@@ -1,0 +1,16 @@
+public class Atm {
+    static void main() {
+        int balance = 5000;
+        int amont = 3000;
+        int withdrowl;
+        if (balance > amont)
+        {
+            withdrowl = balance - amont;
+            System.out.println(withdrowl +" is succesfully recieved");
+        }
+        else
+        {
+            System.out.println(" is not succesful");
+        }
+    }
+}
